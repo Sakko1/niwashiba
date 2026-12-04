@@ -1,7 +1,7 @@
 {
   "category": "lighting",
   "category_label": "照明",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "products": [
     {
       "id": "light-1dot57x",
@@ -7313,7 +7313,7 @@
       "remote": true,
       "mount": "",
       "diameter_mm": null,
-      "price": 27280,
+      "price": 19818,
       "rakuten_item_code": "importshopaqua:10011643",
       "image_real": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk1/10/34000401.jpg?_ex=400x400",
       "image": "",
